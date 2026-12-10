@@ -1,0 +1,8 @@
+# Text files (splitter input/output)
+*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
